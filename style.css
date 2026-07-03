@@ -1,0 +1,110 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:
+    linear-gradient(rgba(255,255,255,.70),rgba(255,255,255,.70)),
+    url("japan-bg.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow:hidden;
+}
+
+.overlay{
+    text-align:center;
+}
+
+h1{
+
+    font-size:72px;
+    color:#b40018;
+    margin-bottom:10px;
+}
+
+.subtitle{
+
+    color:#555;
+    font-size:20px;
+    margin-bottom:50px;
+}
+
+.countdown{
+
+    display:flex;
+    gap:25px;
+    justify-content:center;
+}
+
+.box{
+
+    width:140px;
+    height:140px;
+
+    background:rgba(255,255,255,.35);
+
+    backdrop-filter:blur(10px);
+
+    border:2px solid rgba(180,0,24,.25);
+
+    border-radius:20px;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    transition:.3s;
+}
+
+.box:hover{
+
+    transform:translateY(-8px);
+
+    background:rgba(255,255,255,.55);
+}
+
+.box span{
+
+    font-size:55px;
+
+    color:#b40018;
+
+    font-weight:bold;
+}
+
+.box p{
+
+    margin-top:10px;
+
+    color:#444;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+}
+
+.love{
+
+    margin-top:70px;
+
+    color:#8b0000;
+
+    font-size:28px;
+
+    font-weight:600;
+}
